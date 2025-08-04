@@ -1,0 +1,84 @@
+<div class="movie-container">
+    <div class="top-bar">
+        <div class="button1" (click)="home()">
+            &lt; <span>Back</span>
+        </div>
+        <div class="title-block">
+            <div class="movie-title">
+                <h2>{{ selectedMovie.title }}</h2>
+                <span class="year">{{ selectedMovie.year }}</span>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="label">IMDB RATING</div>
+                    <div class="value">
+                        <i class="fas fa-star"></i>
+                        <span>{{ selectedMovie.rating }}/10</span>
+                    </div>
+                </div>
+                <div class="stat">
+                    <div class="label">YOUR RATING</div>
+                    <div class="value your-rating">
+                        <i class="far fa-star"></i>
+                        <span>RATE</span>
+
+                    </div>
+                </div>
+                <div class="stat">
+                    <div class="label">POPULARITY</div>
+                    <div class="value">
+                        <i class="fas fa-thumbs-up"></i>
+                        <span>{{ selectedMovie.popularity }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="media-row">
+        <div class="poster">
+            <img [src]="selectedMovie.poster[0]" alt="Poster of {{ selectedMovie.title }}" />
+        </div>
+        <div class="video">
+           <iframe *ngIf="trustedResourceUrl" [src]="trustedResourceUrl" width="640" height="360" title="Trailer"
+                allowfullscreen></iframe>
+        </div>
+        <div class="side-panels">
+            <div class="panel"></div>
+            <div class="panel"></div>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <div class="genres">
+            <span class="genre-pill" *ngFor="let g of selectedMovie.genres">{{ g }}</span>
+        </div>
+
+        <div class="description">
+            {{ selectedMovie.description }}
+        </div>
+
+        <div class="people">
+            <div class="people-line" *ngIf="selectedMovie.people?.directors?.length">
+                <span class="label">Director:</span>
+                <ng-container *ngFor="let d of selectedMovie.people.directors; let last = last">
+                    <span class="name" [routerLink]="['/preple', d.pid]" >{{ (d.name ? d.name : d) }}</span><span *ngIf="!last" class="sep">·</span>
+                </ng-container>
+            </div>
+
+            <div class="people-line" *ngIf="selectedMovie.people?.writers?.length">
+                <span class="label">Writer:</span>
+                <ng-container *ngFor="let w of selectedMovie.people.writers; let last = last">
+                    <span class="name" [routerLink]="['/preple', w.pid]">{{ w.name }}</span><span *ngIf="!last" class="sep">·</span>
+                </ng-container>
+            </div>
+
+            <div class="people-line" *ngIf="selectedMovie.people?.actors?.length">
+                <span class="label">Stars:</span>
+                <ng-container *ngFor="let s of selectedMovie.people.actors; let last = last">
+                    <span class="name" [routerLink]="['/preple', s.pid]">{{ s.name }}</span><span *ngIf="!last" class="sep">·</span>
+                </ng-container>
+            </div>
+        </div>
+    </div>
+</div>

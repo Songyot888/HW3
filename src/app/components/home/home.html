@@ -1,0 +1,64 @@
+<div class="container">
+    <div class="container-line"></div>
+    <div class="container-movie" style="color: aliceblue; font-size: 18px;">
+        <span style="padding-left: 0.5%; border-right: 3px solid  #f5c518;padding-right: 0.5rem; margin-right: 0.5rem;">
+        </span>
+        <span>Top 10 on IMDb this Week</span>
+    </div>
+    <div class="container-movie-card">
+        <div class="container-card" #scrollContainer>
+            <button class="scroll-btn left" (click)="scrollLeft()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="container-card1" [routerLink]="['/movie', movie.id]" *ngFor="let movie of Movies; let i = index">
+                <img style="width: 100%; height: 250px; border-radius: 8px;" [src]="movie.poster" alt="64x64">
+                <div style="color: #FFD43B; margin-top: 0.5rem;">
+                    <i class="fas fa-star"></i>
+                    <span style="color: white; margin-left: 8px;">{{movie.rating}}</span>
+                    <span style="color: #3b5fff; padding-left:8%;">
+                        <i class="fa-slab fa-regular fa-star fa-xs"></i>
+                    </span>
+                </div>
+
+                <div class="movie-title">{{i + 1}}.{{movie.title}}</div>
+
+                <div class="button-group">
+                    <button type="button" class="btn btn-light custom-light">
+                        <span><i class="fa-regular fa-plus fa-xl" style="color: #267ff5;"></i></span>
+                        Watchlist
+                    </button>
+                    <button [routerLink]="['/movie', movie.id]" type="button" style="background-color: #222; color: #ffffff; border: none;">
+                        <span>
+                            <i class="fa-solid fa-play fa-sm" style="color: #ffffff;"></i>
+                        </span>
+                        Traller
+                    </button>
+                </div>
+            </div>
+            <button class="scroll-btn right" (click)="scrollRight()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="container-line"></div>
+        <div class="container-preple">
+            <div class="titel-pre">
+                <span
+                    style="padding-left: 0.5%; border-right: 3px solid  #f5c518;padding-right: 0.5rem; margin-right: 0.5rem;"></span>
+                <span>Born today</span>
+            </div>
+            <div class="prepel-about">
+                <div class="container-preple-area" *ngFor="let preple of Preple; let i = index">
+                    <div class="crad-preple" [routerLink]="['/preple', preple.id]">
+                        <img style="width:150px; height: 150px; border-radius: 50%; ;" src="{{ preple.image }}"
+                            alt="64x64">
+                        <div class="titel_preple">
+                            <span> {{preple.firstName}} {{preple.lastName}}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

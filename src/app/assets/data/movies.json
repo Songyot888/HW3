@@ -1,0 +1,243 @@
+[
+  {
+    "id": "m001",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BOGM5MzA3MDAtYmEwMi00ZDNiLTg4MDgtMTZjOTc0ZGMyNTIwXkEyXkFqcGc@._V1_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BMGYyNTk4OTUtZmIwMC00NDdjLWJiMjctNWQ3M2Y3ZjA5ZDcxXkEyXkFqcGc@._V1_FMjpg_UY467_.jpg"
+    ],
+    "rating": 7.5,
+    "popularity": 92,
+    "videoUrl": "https://www.youtube.com/embed/18QQWa5MEcs?si=3xjO_GzeFHls-O-N",
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "description": "An action-packed sci-fi thriller about a team of four heroes who gain extraordinary powers from a scientific accident. Led by Reed Richards, the group must unite to protect the world from a dangerous threat.",
+    "people": {
+      "actors": [
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mister Fantastic",
+          "pid": "p001"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman",
+          "pid": "p002"
+        },
+        { "name": "Ebon Moss-Bachrach", "character": "Ben Grimm / The Thing" },
+        { "name": "Joseph Quinn", "character": "Johnny Storm / Human Torch" }
+      ],
+      "directors": [{ "name":"Matt Shakman" ,"pid": "p003"}],
+      "writers": [
+        { "name": "Josh Friedman", "role": "screenplay" },
+        { "name": "Eric Pearson", "role": "screenplay", "pid": "p004" },
+        { "name": "Jeff Kaplan", "role": "screenplay" },
+        { "name": "Ian Springer", "role": "screenplay" },
+        { "name": "Eric Pearson", "role": "story", "pid": "p004" },
+        { "name": "Jeff Kaplan", "role": "story" },
+        { "name": "Ian Springer", "role": "story" },
+        { "name": "Kat Wood", "role": "story", "pid": "p005" },
+        { "name": "Stan Lee", "role": "comic", "pid": "p006" },
+        { "name": "Jack Kirby", "role": "comic", "pid": "p007" },
+        { "name": "Stan Lee", "role": "creator", "pid": "p006" },
+        { "name": "Jack Kirby", "role": "creator", "pid": "p007" }
+      ]
+    }
+  },
+  {
+    "id": "m002",
+    "title": "Happy Gilmore 2",
+    "year": 2025,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BYjNiMzM1ZDYtNTljMC00MTMwLTk3MjAtM2RjYzBmMjM5OTU4XkEyXkFqcGc@._V1_FMjpg_UY474_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BYTQyNTRmYjItMDBjYi00YWNhLWEwMmQtNzJhODNiNjEzOWJlXkEyXkFqcGc@._V1_FMjpg_UY711_.jpg"
+    ],
+    "rating": 6.3,
+    "popularity": 95,
+    "videoUrl": "https://www.youtube.com/embed/alBuSbDUSig?si=0LV8GJI6eUyAxFK8",
+    "genres": ["Comedy", "Sport"],
+    "description": "The comedic sequel following Happy Gilmore as he returns to the golf course with more laughs, wild antics, and fierce competition against old rivals.",
+    "people": {
+      "actors": [
+        { "name": "Adam Sandler", "character": "Happy Gilmore", "pid": "p008" },
+        { "name": "Julie Bowen", "character": "Virginia" },
+        { "name": "Christopher McDonald", "character": "Shooter McGavin" },
+        { "name": "Benny Safdie", "character": "Frank Manatee" }
+      ],
+      "directors": [{ "name": "Kyle Newacheck", "pid": "p009" }],
+      "writers": [
+        { "name": "Tim Herlihy", "role": "written by &" },
+        { "name": "Adam Sandler", "role": "written by", "pid": "p008" }
+      ]
+    }
+  },
+  {
+    "id": "m003",
+    "title": "Together",
+    "year": 2025,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BOWI1Mzg0OWUtNDYxYy00Mzk3LTgxMjMtYWYxZjJhMjI4NDcyXkEyXkFqcGc@._V1_FMjpg_UY474_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BOWI1Mzg0OWUtNDYxYy00Mzk3LTgxMjMtYWYxZjJhMjI4NDcyXkEyXkFqcGc@._V1_FMjpg_UY576_.jpg"
+    ],
+    "rating": 7.6,
+    "popularity": 60,
+    "videoUrl": "https://www.youtube.com/embed/pGhMbnyC1e8?si=dJqcz1Snmfy95d_6",
+    "genres": ["Horror", "Romance"],
+    "description": "A horror-romance that explores love amidst fear and darkness, following Tim and Millie as they face mysterious and chilling challenges.",
+    "people": {
+      "actors": [
+        { "name": "Dave Franco", "character": "Tim" },
+        { "name": "Alison Brie", "character": "Millie" },
+        { "name": "Damon Herriman", "character": "Jamie" },
+        { "name": "Mia Morrissey", "character": "Cath" }
+      ],
+      "directors": ["Michael Shanks"],
+      "writers": [{ "name": "Michael Shanks", "role": "written by" }]
+    }
+  },
+  {
+    "id": "m004",
+    "title": "The Naked Gun",
+    "year": 2025,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BZGY2Nzc4ZjYtZDBjOS00ZWJmLTk1MjctNGJhOTE1NTQ0Y2E2XkEyXkFqcGc@._V1_FMjpg_UY337_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BNGFlNDhkNzItZjgxNC00OGYzLWFjZDAtZTJmNDY5ZmEyZDc0XkEyXkFqcGc@._V1_FMjpg_UY474_.jpg"
+    ],
+    "rating": "-",
+    "popularity": 70,
+    "videoUrl": "https://www.youtube.com/embed/uLguU7WLreA?si=AwFUfavIoJxAELdS",
+    "genres": ["Action", "Comedy", "Crime"],
+    "description": "An action-comedy crime story featuring Frank Drebin Jr., a bumbling police officer who embarks on chaotic and hilarious adventures to catch criminals.",
+    "people": {
+      "actors": [
+        { "name": "Liam Neeson", "character": "Frank Drebin Jr." },
+        { "name": "Pamela Anderson", "character": "Beth Davenport" },
+        { "name": "Paul Walter Hauser", "character": "Ed Hocken Jr." },
+        { "name": "Danny Huston", "character": "Richard Cane" }
+      ],
+      "directors": ["Akiva Schaffer"],
+      "writers": [
+        {"name": "Dan Gregor","role": "written by"},
+        {"name": "Doug Mand","role": "written by"},
+        {"name": "Akiva Schaffer","role": "written by"},
+        {"name": "Jim Abrahams","role": "based on the television series 'Police Squad' created by"},
+        {"name": "David Zucker","role": "based on the television series 'Police Squad' created by"},
+        {"name": "Jerry Zucker","role": "based on the television series 'Police Squad' created by"}
+      ]
+    }
+  },
+  {
+    "id": "m005",
+    "title": "The Naked Gun: From the Files of Police Squad!",
+    "year": 2025,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BZTI5N2I1MjAtNTc0Yy00ZDIyLThkZTctMGQ5NTBhNjIwMWQ0XkEyXkFqcGc@._V1_FMjpg_UY502_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BOWY0NzVlYzItNzFjNS00OWJmLThjYmItMWRhZDdiZDdiYTg1XkEyXkFqcGc@._V1_FMjpg_UY679_.jpg"
+    ],
+    "rating": 7.6,
+    "popularity": 68,
+    "videoUrl": "https://www.youtube.com/embed/OC2lS3JoIQs?si=5jkP11s3WJtmtqge",
+    "genres": ["Comedy", "Crime"],
+    "description": "A comedic crime film starring Lt. Frank Drebin on a mission full of mishaps and laughter as he battles criminals with his unique style.",
+    "people": {
+      "actors": [
+        { "name": "Leslie Nielsen", "character": "Lt. Frank Drebin" },
+        { "name": "Priscilla Presley", "character": "Jane Spencer" },
+        { "name": "Ricardo Montalban", "character": "Vincent Ludwig" }
+      ],
+      "directors": ["David Zucker"],
+      "writers": [
+        { "name": "Jerry Zucker", "role": "written by &" },
+        { "name": "Jim Abrahams", "role": "written by &" },
+        { "name": "David Zucker", "role": "written by &" },
+        { "name": "Jim Abrahams", "role": "television series:'Police Squad &'"  }
+      ]
+    }
+  },
+  {
+    "id": "m006",
+    "title": "Police Squad!",
+    "year": 1982,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BZGFlYWNlMTAtOTIxZS00NGYyLTg4ZTAtZjBkYzJkZWVhMjI0XkEyXkFqcGc@._V1_FMjpg_UY456_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BMTY2NjU3ODUwNF5BMl5BanBnXkFtZTYwODgzODM5._V1_.jpg"
+    ],
+    "rating": 8.4,
+    "popularity": 50,
+    "videoUrl": "https://www.youtube.com/embed/het1kl-A8qw?si=VGUscJnYuiAwmBIY",
+    "genres": ["Comedy", "Crime"],
+    "description": "A classic comedy crime TV series featuring a quirky police team solving strange cases with hilarious results.",
+    "people": {
+      "actors": [
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman",
+          "pid": "p002"
+        },
+        { "name": "Ebon Moss-Bachrach", "character": "Ben Grimm / The Thing" },
+        { "name": "Joseph Quinn", "character": "Johnny Storm / Human Torch" }
+      ],
+      "directors": ["Joe Dante"],
+      "writers": [
+        { "name": "Jim Abrahams", "role": "created by" },
+        { "name": "Jim Abrahams", "role": "written by" },
+        { "name": "Tino Insana", "role": "story editor" },
+        { "name": "David Misch", "role": "executive story editor" }
+      ]
+    }
+  },
+  {
+    "id": "m007",
+    "title": "Airplane!",
+    "year": 1980,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BMTU5MWM5NmMtZmJlOC00ODM0LWJlNDEtZjU3MWEzMDcxNzgzXkEyXkFqcGc@._V1_FMjpg_UY337_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BNGMxMDRhMjItMDNlZi00MDIzLWE5MDQtODljMDQ3MWM1Y2E4XkEyXkFqcGc@._V1_.jpg"
+    ],
+    "rating": 7.7,
+    "popularity": 60,
+    "videoUrl": "https://www.youtube.com/embed/xlDXQdgx_QU?si=v1i7Wxyk4ue7sUcx",
+    "genres": ["Comedy"],
+    "description": "A classic comedy about a troubled flight filled with hilarious situations and unforgettable characters, directed by Jim Abrahams.",
+    "people": {
+      "actors": [
+        { "name": "Kareem Abdul-Jabbar", "character": "Roger Murdock(as Kareem Abdul-Jabaar)" },
+        { "name": "Lloyd Bridges", "character": "Steve McCroskey" },
+        { "name": "Peter Graves", "character": "Captain Clarence Oveur" }
+      ],
+      "directors": ["Jim Abrahams"],
+      "writers": [
+        { "name": "Jim Abrahams", "role": "written for the screen by &" },
+        { "name": "Hall Bartlett", "role": "screenplay 'Zero Hour' (uncredited)" },
+        { "name": "Arthur Hailey", "role": "teleplay 'Flight Into Danger' (uncredited)" }
+      ]
+    }
+  },
+  {
+    "id": "m008",
+    "title": "Star Trek: Strange New Worlds",
+    "year": 2022,
+    "poster": [
+      "https://m.media-amazon.com/images/M/MV5BOWY1Y2ZlNzctMzIwMi00NTM3LWJiNDUtMTZmYWY0Y2NmZmE2XkEyXkFqcGc@._V1_FMjpg_UY337_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BYjEwM2YxYTUtOWYwZS00Y2ZkLWE2NjctY2YyNWFiNGI1OGE4XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg"
+    ],
+    "rating": 8.3,
+    "popularity": 80,
+    "videoUrl": "https://www.youtube.com/embed/cwqPH7UhKYI?si=G8qVb8akyJo6KYi8",
+    "genres": ["Action","Adventure","Sci-Fi"],
+    "description": "An action-adventure sci-fi series exploring new worlds with Captain and crew facing challenges in space exploration and personal relationships.",
+    "people": {
+      "actors": [
+        { "name": "Christina Chong", "character": "La'an Noonien-Singh/La'an" },
+        { "name": "Ethan Peck", "character": "Spock/Science Officer Spock" },
+        { "name": "Celia Rose Gooding", "character": "Nyota Uhura/Cadet Nyota Uhura" }
+      ],
+      "directors": ["Chris Fisher"],
+      "writers": [
+        { "name": "Akiva Goldsman", "role": "created by" },
+        { "name": "Henry Alonso Myers", "role": "teleplay by" },
+        { "name": "Davy Perez", "role": "written by" }
+      ]
+    }
+  }
+]
